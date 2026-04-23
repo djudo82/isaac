@@ -1,0 +1,32 @@
+{
+  "Japan": {
+    "value": 1.2,
+    "unit": "cm/month",
+    "source": "GEONET-2023"
+  },
+  "Cascadia": {
+    "value": 0.8,
+    "unit": "cm/year",
+    "source": "UNAVCO"
+  },
+  "California": {
+    "value": 0.4,
+    "unit": "cm/year",
+    "source": "CalGPS-2022"
+  },
+  "Philippines": {
+    "value": 1.6,
+    "unit": "cm/month",
+    "source": "PHIVOLCS-2023"
+  },
+  "Indonesia": {
+    "value": 1.1,
+    "unit": "cm/month",
+    "source": "BIG-Indonesia"
+  },
+  "Alaska": {
+    "value": 0.9,
+    "unit": "cm/month",
+    "source": "AVO/UNAVCO"
+  }
+}

@@ -1,0 +1,237 @@
+[
+  {
+    "timestamp": "2025-06-18T16:18:18.698Z",
+    "region": "global",
+    "riskScore": 78.8,
+    "level": "green",
+    "topDrivers": [
+      {
+        "factor": "V",
+        "value": 1.5,
+        "contribution": 0.02
+      },
+      {
+        "factor": "Fo",
+        "value": 0,
+        "contribution": 0
+      },
+      {
+        "factor": "Bz",
+        "value": 0,
+        "contribution": 0
+      }
+    ],
+    "alert": {
+      "level": "green",
+      "min": 0,
+      "text": "Low risk – background tectonic activity only",
+      "emoji": "🟢",
+      "advice": [
+        "Normal conditions, no action required"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 0,
+      "M": 0,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 0,
+      "ET": 40,
+      "Gt": 35,
+      "Cr": 0,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 0,
+      "region": "global",
+      "timestamp": "2025-06-18T16:18:18.686Z",
+      "Bz_timestamp": "2025-06-18T16:18:18.686Z",
+      "X_timestamp": "2025-06-18T16:18:18.686Z",
+      "fireCount": 0,
+      "VEI_hist": 3,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "unknown"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T15:19:47.652Z",
+    "region": "global",
+    "riskScore": 344,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 36,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 59.400000000000006,
+      "region": "global",
+      "timestamp": "2025-06-18T15:19:47.162Z",
+      "Bz_timestamp": "2025-06-18T15:19:47.162Z",
+      "X_timestamp": "2025-06-18T15:16:00Z",
+      "fireCount": 17484,
+      "VEI_hist": 3,
+      "thermalVelocity": 2869,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "unknown"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T15:00:11.728Z",
+    "region": "global",
+    "riskScore": 317.5,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 104.52,
+        "contribution": 0.33
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.31
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.16
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 80.39999999999999,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 58.4,
+      "region": "global",
+      "timestamp": "2025-06-18T15:00:11.138Z",
+      "Bz_timestamp": "2025-06-18T15:00:11.138Z",
+      "X_timestamp": "2025-06-18T14:56:00Z",
+      "fireCount": 11746,
+      "VEI_hist": 3,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "unknown"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T13:13:30.888Z",
+    "region": "global",
+    "riskScore": 330,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 117,
+        "contribution": 0.35
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.3
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.16
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 90,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 59.199999999999996,
+      "region": "global",
+      "timestamp": "2025-06-18T13:13:30.496Z",
+      "Bz_timestamp": "2025-06-18T13:13:30.496Z",
+      "X_timestamp": "2025-06-18T13:10:00Z",
+      "fireCount": 11066,
+      "VEI_hist": 3,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "unknown"
+    }
+  }
+]

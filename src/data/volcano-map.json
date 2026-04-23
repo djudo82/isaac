@@ -1,0 +1,50 @@
+{
+  "Japan": {
+    "Asama": "283030",
+    "Sakurajima": "282110",
+    "Aso": "282050"
+  },
+  "Cascadia": {
+    "Mount St. Helens": "321050",
+    "Mount Rainier": "321030",
+    "Mount Hood": "322010"
+  },
+  "Philippines": {
+    "Mayon": "273020",
+    "Taal": "273070",
+    "Pinatubo": "273083"
+  },
+  "Alaska": {
+    "Pavlof": "312030",
+    "Shishaldin": "311360",
+    "Redoubt": "313030"
+  },
+  "Indonesia": {
+    "Merapi": "263250",
+    "Sinabung": "261080",
+    "Semeru": "263300"
+  },
+  "Hawaii": {
+    "Kilauea": "332010",
+    "Mauna Loa": "332020"
+  },
+  "Iceland": {
+    "Grímsvötn": "373010",
+    "Katla": "372020",
+    "Eyjafjallajökull": "371070"
+  },
+  "Italy": {
+    "Etna": "211060",
+    "Stromboli": "211040",
+    "Vesuvius": "211020"
+  },
+  "Chile": {
+    "Villarrica": "357150",
+    "Llaima": "357120",
+    "Lascar": "355100"
+  },
+  "Mexico": {
+    "Popocatépetl": "341090",
+    "Colima": "341040"
+  }
+}

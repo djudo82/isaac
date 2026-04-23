@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "sveltekit-app/package.json", "use": "@vercel/sveltekit" }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "sveltekit-app/$1" },
+    { "src": "/(.*)", "dest": "sveltekit-app/$1" }
+  ]
+}

@@ -1,0 +1,237 @@
+[
+  {
+    "timestamp": "2025-06-18T16:17:06.080Z",
+    "region": "Philippines",
+    "riskScore": 79.3,
+    "level": "green",
+    "topDrivers": [
+      {
+        "factor": "V",
+        "value": 2,
+        "contribution": 0.03
+      },
+      {
+        "factor": "Fo",
+        "value": 0,
+        "contribution": 0
+      },
+      {
+        "factor": "Bz",
+        "value": 0,
+        "contribution": 0
+      }
+    ],
+    "alert": {
+      "level": "green",
+      "min": 0,
+      "text": "Low risk – background tectonic activity only",
+      "emoji": "🟢",
+      "advice": [
+        "Normal conditions, no action required"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 0,
+      "M": 0,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 0,
+      "ET": 40,
+      "Gt": 35,
+      "Cr": 0,
+      "L": 1.271,
+      "V": 2,
+      "SwarmScore": 0,
+      "region": "Philippines",
+      "timestamp": "2025-06-18T16:17:06.065Z",
+      "Bz_timestamp": "2025-06-18T16:17:06.065Z",
+      "X_timestamp": "2025-06-18T16:17:06.065Z",
+      "fireCount": 0,
+      "VEI_hist": 4,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "PHIVOLCS-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T15:19:16.490Z",
+    "region": "Philippines",
+    "riskScore": 344.5,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 36,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2,
+      "SwarmScore": 59.400000000000006,
+      "region": "Philippines",
+      "timestamp": "2025-06-18T15:19:16.046Z",
+      "Bz_timestamp": "2025-06-18T15:19:16.046Z",
+      "X_timestamp": "2025-06-18T15:16:00Z",
+      "fireCount": 11746,
+      "VEI_hist": 4,
+      "thermalVelocity": 0,
+      "SO2": 0.000009,
+      "so2Source": "Earth Engine",
+      "upliftSource": "PHIVOLCS-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T14:59:39.285Z",
+    "region": "Philippines",
+    "riskScore": 343.5,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2,
+      "SwarmScore": 58.4,
+      "region": "Philippines",
+      "timestamp": "2025-06-18T14:59:38.833Z",
+      "Bz_timestamp": "2025-06-18T14:59:38.833Z",
+      "X_timestamp": "2025-06-18T14:56:00Z",
+      "fireCount": 11746,
+      "VEI_hist": 4,
+      "thermalVelocity": null,
+      "SO2": 0.000009,
+      "so2Source": "Earth Engine",
+      "upliftSource": "PHIVOLCS-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T13:13:06.542Z",
+    "region": "Philippines",
+    "riskScore": 338.3,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 124.8,
+        "contribution": 0.37
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.3
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 96,
+      "L": 1.271,
+      "V": 2,
+      "SwarmScore": 59.199999999999996,
+      "region": "Philippines",
+      "timestamp": "2025-06-18T13:13:06.065Z",
+      "Bz_timestamp": "2025-06-18T13:13:06.065Z",
+      "X_timestamp": "2025-06-18T13:10:00Z",
+      "fireCount": 11066,
+      "VEI_hist": 4,
+      "thermalVelocity": null,
+      "SO2": 0.000009,
+      "so2Source": "Earth Engine",
+      "upliftSource": "PHIVOLCS-2023"
+    }
+  }
+]

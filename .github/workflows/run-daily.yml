@@ -1,0 +1,39 @@
+name: Daily ISAAC Run
+
+on:
+  schedule:
+    - cron: '0 6 * * *'  # Runs every day at 06:00 UTC
+  workflow_dispatch:     # Allows manual trigger from GitHub UI
+
+jobs:
+  isaac:
+    name: 🌍 ISAAC Multi-Region Run
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: ⬇️ Checkout repo
+        uses: actions/checkout@v3
+
+      - name: 🟢 Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+
+      - name: 🐍 Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: 📦 Install Node.js dependencies
+        run: npm install
+
+      - name: 📦 Install Python dependencies
+        run: pip install earthengine-api
+
+      - name: 🔐 Inject Earth Engine Credentials
+        run: |
+          mkdir -p ~/.config/earthengine
+          echo "${{ secrets.EE_CREDENTIALS }}" > ~/.config/earthengine/credentials
+
+      - name: 🚀 Run ISAAC multi-region pipeline
+        run: node cron/run-daily.js

@@ -1,0 +1,33 @@
+name: Monthly VEI Scraper
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'  # 1st of every month at 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  scrape-vei:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: ⬇️ Checkout repo
+        uses: actions/checkout@v3
+
+      - name: 🐧 Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+
+      - name: 📦 Install Puppeteer
+        run: npm install puppeteer
+
+      - name: 🚀 Run VEI Scraper
+        run: node scripts/scrape-vei.js
+
+      - name: 🔼 Commit VEI updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/vei-config.json
+          git commit -m "🔄 Auto-update VEI config (monthly scraper)" || echo "No changes"
+          git push

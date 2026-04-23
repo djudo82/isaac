@@ -1,0 +1,41 @@
+{
+  "timestamp": "2025-06-17T21:41:15.418Z",
+  "region": "Japan",
+  "riskScore": 567.6,
+  "level": "orange",
+  "topDrivers": [
+    {
+      "factor": "Fo",
+      "value": 210.6,
+      "contribution": 0.37
+    },
+    {
+      "factor": "Cr",
+      "value": 150,
+      "contribution": 0.26
+    },
+    {
+      "factor": "T",
+      "value": 100,
+      "contribution": 0.18
+    }
+  ],
+  "data": {
+    "S": 79370052673.0,
+    "T": 100,
+    "M": 6.2,
+    "Bz": 27.4,
+    "X": 16,
+    "A": 0.7,
+    "Qf": 18.3,
+    "ET": 0.22,
+    "L": 1,
+    "Gt": 3,
+    "Cr": 100,
+    "Fo": 81,
+    "V": 67.5,
+    "region": "Japan",
+    "Bz_timestamp": "2025-06-17T18:41:15.417Z",
+    "X_timestamp": "2025-06-17T15:41:15.418Z"
+  }
+}

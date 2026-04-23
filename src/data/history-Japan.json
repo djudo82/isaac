@@ -1,0 +1,296 @@
+[
+  {
+    "timestamp": "2025-06-18T16:16:47.907Z",
+    "region": "Japan",
+    "riskScore": 80.9,
+    "level": "green",
+    "topDrivers": [
+      {
+        "factor": "V",
+        "value": 3,
+        "contribution": 0.04
+      },
+      {
+        "factor": "Fo",
+        "value": 0,
+        "contribution": 0
+      },
+      {
+        "factor": "Bz",
+        "value": 0,
+        "contribution": 0
+      }
+    ],
+    "alert": {
+      "level": "green",
+      "min": 0,
+      "text": "Low risk – background tectonic activity only",
+      "emoji": "🟢",
+      "advice": [
+        "Normal conditions, no action required"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 0,
+      "M": 0,
+      "Bz": 0,
+      "X": 0,
+      "A": 1.7132650678124999,
+      "Qf": 0,
+      "ET": 40,
+      "Gt": 35,
+      "Cr": 0,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 0,
+      "region": "Japan",
+      "timestamp": "2025-06-18T16:16:47.872Z",
+      "Bz_timestamp": "2025-06-18T16:16:47.872Z",
+      "X_timestamp": "2025-06-18T16:16:47.872Z",
+      "fireCount": 0,
+      "VEI_hist": 5,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "GEONET-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T15:19:11.131Z",
+    "region": "Japan",
+    "riskScore": 262.1,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 150,
+        "contribution": 0.57
+      },
+      {
+        "factor": "M",
+        "value": 43.2,
+        "contribution": 0.16
+      },
+      {
+        "factor": "T",
+        "value": 40,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 40,
+      "M": 48,
+      "Bz": 0,
+      "X": 0,
+      "A": 1.7157856336458337,
+      "Qf": 1,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 1.7999999999999998,
+      "region": "Japan",
+      "timestamp": "2025-06-18T15:19:10.532Z",
+      "Bz_timestamp": "2025-06-18T15:19:10.532Z",
+      "X_timestamp": "2025-06-18T15:16:00Z",
+      "fireCount": 96,
+      "VEI_hist": 5,
+      "thermalVelocity": 0,
+      "SO2": 0.000011,
+      "so2Source": "Earth Engine",
+      "upliftSource": "GEONET-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T14:59:32.316Z",
+    "region": "Japan",
+    "riskScore": 262.1,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 150,
+        "contribution": 0.57
+      },
+      {
+        "factor": "M",
+        "value": 43.2,
+        "contribution": 0.16
+      },
+      {
+        "factor": "T",
+        "value": 40,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 40,
+      "M": 48,
+      "Bz": 0,
+      "X": 0,
+      "A": 1.7166451869791666,
+      "Qf": 1,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 1.7999999999999998,
+      "region": "Japan",
+      "timestamp": "2025-06-18T14:59:31.689Z",
+      "Bz_timestamp": "2025-06-18T14:59:31.689Z",
+      "X_timestamp": "2025-06-18T14:56:00Z",
+      "fireCount": 96,
+      "VEI_hist": 5,
+      "thermalVelocity": 0,
+      "SO2": 0.000011,
+      "so2Source": "Earth Engine",
+      "upliftSource": "GEONET-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T14:00:18.002Z",
+    "region": "Japan",
+    "riskScore": 262.1,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 150,
+        "contribution": 0.57
+      },
+      {
+        "factor": "M",
+        "value": 43.2,
+        "contribution": 0.16
+      },
+      {
+        "factor": "T",
+        "value": 40,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 40,
+      "M": 48,
+      "Bz": 0,
+      "X": 0,
+      "A": 1.7192368735416665,
+      "Qf": 1,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 1.7999999999999998,
+      "region": "Japan",
+      "timestamp": "2025-06-18T13:44:23.524Z",
+      "Bz_timestamp": "2025-06-18T13:44:23.524Z",
+      "X_timestamp": "2025-06-18T13:40:00Z",
+      "fireCount": 96,
+      "VEI_hist": 5,
+      "thermalVelocity": null,
+      "SO2": 0.000011,
+      "so2Source": "Earth Engine",
+      "upliftSource": "GEONET-2023"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T13:13:00.266Z",
+    "region": "Japan",
+    "riskScore": 262.1,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 150,
+        "contribution": 0.57
+      },
+      {
+        "factor": "M",
+        "value": 43.2,
+        "contribution": 0.16
+      },
+      {
+        "factor": "T",
+        "value": 40,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 40,
+      "M": 48,
+      "Bz": 0,
+      "X": 0,
+      "A": 1.7213060567708331,
+      "Qf": 1,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 1.7999999999999998,
+      "region": "Japan",
+      "timestamp": "2025-06-18T13:12:59.725Z",
+      "Bz_timestamp": "2025-06-18T13:12:59.725Z",
+      "X_timestamp": "2025-06-18T13:09:00Z",
+      "fireCount": 96,
+      "VEI_hist": 5,
+      "thermalVelocity": null,
+      "SO2": 0.000011,
+      "so2Source": "Earth Engine",
+      "upliftSource": "GEONET-2023"
+    }
+  }
+]

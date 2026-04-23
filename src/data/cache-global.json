@@ -1,0 +1,58 @@
+{
+  "timestamp": "2025-06-18T16:18:18.698Z",
+  "region": "global",
+  "riskScore": 78.8,
+  "level": "green",
+  "topDrivers": [
+    {
+      "factor": "V",
+      "value": 1.5,
+      "contribution": 0.02
+    },
+    {
+      "factor": "Fo",
+      "value": 0,
+      "contribution": 0
+    },
+    {
+      "factor": "Bz",
+      "value": 0,
+      "contribution": 0
+    }
+  ],
+  "alert": {
+    "level": "green",
+    "min": 0,
+    "text": "Low risk – background tectonic activity only",
+    "emoji": "🟢",
+    "advice": [
+      "Normal conditions, no action required"
+    ],
+    "calculated": true
+  },
+  "data": {
+    "S": 0,
+    "T": 0,
+    "M": 0,
+    "Bz": 0,
+    "X": 0,
+    "A": 1,
+    "Qf": 0,
+    "ET": 40,
+    "Gt": 35,
+    "Cr": 0,
+    "L": 1.271,
+    "V": 1.5,
+    "SwarmScore": 0,
+    "region": "global",
+    "timestamp": "2025-06-18T16:18:18.686Z",
+    "Bz_timestamp": "2025-06-18T16:18:18.686Z",
+    "X_timestamp": "2025-06-18T16:18:18.686Z",
+    "fireCount": 0,
+    "VEI_hist": 3,
+    "thermalVelocity": null,
+    "SO2": 0,
+    "so2Source": "IRSAT",
+    "upliftSource": "unknown"
+  }
+}

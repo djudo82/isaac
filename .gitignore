@@ -1,0 +1,7 @@
+.env
+sveltekit-app/.env
+node_modules/
+sveltekit-app/node_modules/
+sveltekit-app/.svelte-kit/
+sveltekit-app/build/
+logs/

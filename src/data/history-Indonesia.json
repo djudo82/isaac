@@ -1,0 +1,237 @@
+[
+  {
+    "timestamp": "2025-06-18T16:17:24.245Z",
+    "region": "Indonesia",
+    "riskScore": 79.8,
+    "level": "green",
+    "topDrivers": [
+      {
+        "factor": "V",
+        "value": 2.5,
+        "contribution": 0.03
+      },
+      {
+        "factor": "Fo",
+        "value": 0,
+        "contribution": 0
+      },
+      {
+        "factor": "Bz",
+        "value": 0,
+        "contribution": 0
+      }
+    ],
+    "alert": {
+      "level": "green",
+      "min": 0,
+      "text": "Low risk – background tectonic activity only",
+      "emoji": "🟢",
+      "advice": [
+        "Normal conditions, no action required"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 0,
+      "M": 0,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 0,
+      "ET": 40,
+      "Gt": 35,
+      "Cr": 0,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 0,
+      "region": "Indonesia",
+      "timestamp": "2025-06-18T16:17:24.232Z",
+      "Bz_timestamp": "2025-06-18T16:17:24.232Z",
+      "X_timestamp": "2025-06-18T16:17:24.232Z",
+      "fireCount": 0,
+      "VEI_hist": 5,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "BIG-Indonesia"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T15:19:27.677Z",
+    "region": "Indonesia",
+    "riskScore": 345,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 36,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 59.400000000000006,
+      "region": "Indonesia",
+      "timestamp": "2025-06-18T15:19:22.305Z",
+      "Bz_timestamp": "2025-06-18T15:19:22.305Z",
+      "X_timestamp": "2025-06-18T15:16:00Z",
+      "fireCount": 17484,
+      "VEI_hist": 5,
+      "thermalVelocity": 2869,
+      "SO2": 0.000007,
+      "so2Source": "Earth Engine",
+      "upliftSource": "BIG-Indonesia"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T14:59:46.438Z",
+    "region": "Indonesia",
+    "riskScore": 344,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 58.4,
+      "region": "Indonesia",
+      "timestamp": "2025-06-18T14:59:45.531Z",
+      "Bz_timestamp": "2025-06-18T14:59:45.531Z",
+      "X_timestamp": "2025-06-18T14:56:00Z",
+      "fireCount": 11746,
+      "VEI_hist": 5,
+      "thermalVelocity": null,
+      "SO2": 0.000007,
+      "so2Source": "Earth Engine",
+      "upliftSource": "BIG-Indonesia"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T13:13:12.819Z",
+    "region": "Indonesia",
+    "riskScore": 344,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 2.5,
+      "SwarmScore": 59.199999999999996,
+      "region": "Indonesia",
+      "timestamp": "2025-06-18T13:13:12.338Z",
+      "Bz_timestamp": "2025-06-18T13:13:12.338Z",
+      "X_timestamp": "2025-06-18T13:10:00Z",
+      "fireCount": 11066,
+      "VEI_hist": 5,
+      "thermalVelocity": null,
+      "SO2": 0.000007,
+      "so2Source": "Earth Engine",
+      "upliftSource": "BIG-Indonesia"
+    }
+  }
+]

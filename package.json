@@ -1,0 +1,43 @@
+{
+  "name": "isaac-backend",
+  "version": "1.0.0",
+  "description": "ISAAC – Integrated Seismic & Atmospheric Alert Core (Risk Forecasting Engine)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "setup-env": "node scripts/setup-env.mjs",
+    "dev": "node server.js",
+    "start": "node src/index.js",
+    "run-daily": "node cron/run-daily.js",
+    "forecast": "node src/api/forecast.js",
+    "latest": "node src/api/latest.js",
+    "report": "node src/api/report.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "seismic",
+    "forecasting",
+    "space-weather",
+    "geodata",
+    "volcano",
+    "tsunami",
+    "ISAAC",
+    "risk-engine",
+    "disaster-prep"
+  ],
+  "author": "Dax Judo",
+  "license": "MIT",
+  "dependencies": {
+    "astronomy-engine": "^2.1.19",
+    "axios": "^1.6.8",
+    "chalk": "^5.3.0",
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.4",
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "form-data": "^4.0.3"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  }
+}

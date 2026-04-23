@@ -1,0 +1,58 @@
+{
+  "timestamp": "2025-06-18T16:16:56.998Z",
+  "region": "Cascadia",
+  "riskScore": 102.3,
+  "level": "green",
+  "topDrivers": [
+    {
+      "factor": "V",
+      "value": 2.2,
+      "contribution": 0.02
+    },
+    {
+      "factor": "Fo",
+      "value": 0,
+      "contribution": 0
+    },
+    {
+      "factor": "Bz",
+      "value": 0,
+      "contribution": 0
+    }
+  ],
+  "alert": {
+    "level": "green",
+    "min": 0,
+    "text": "Low risk – background tectonic activity only",
+    "emoji": "🟢",
+    "advice": [
+      "Normal conditions, no action required"
+    ],
+    "calculated": true
+  },
+  "data": {
+    "S": 0,
+    "T": 0,
+    "M": 0,
+    "Bz": 0,
+    "X": 0,
+    "A": 1.3994350011111112,
+    "Qf": 0,
+    "ET": 40,
+    "Gt": 35,
+    "Cr": 0,
+    "L": 1.271,
+    "V": 2,
+    "SwarmScore": 0,
+    "region": "Cascadia",
+    "timestamp": "2025-06-18T16:16:56.977Z",
+    "Bz_timestamp": "2025-06-18T16:16:56.977Z",
+    "X_timestamp": "2025-06-18T16:16:56.977Z",
+    "fireCount": 0,
+    "VEI_hist": 4,
+    "thermalVelocity": null,
+    "SO2": 0,
+    "so2Source": "IRSAT",
+    "upliftSource": "UNAVCO"
+  }
+}

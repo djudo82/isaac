@@ -1,0 +1,237 @@
+[
+  {
+    "timestamp": "2025-06-18T16:17:51.464Z",
+    "region": "Italy",
+    "riskScore": 78.8,
+    "level": "green",
+    "topDrivers": [
+      {
+        "factor": "V",
+        "value": 1.5,
+        "contribution": 0.02
+      },
+      {
+        "factor": "Fo",
+        "value": 0,
+        "contribution": 0
+      },
+      {
+        "factor": "Bz",
+        "value": 0,
+        "contribution": 0
+      }
+    ],
+    "alert": {
+      "level": "green",
+      "min": 0,
+      "text": "Low risk – background tectonic activity only",
+      "emoji": "🟢",
+      "advice": [
+        "Normal conditions, no action required"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 0,
+      "M": 0,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 0,
+      "ET": 40,
+      "Gt": 35,
+      "Cr": 0,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 0,
+      "region": "Italy",
+      "timestamp": "2025-06-18T16:17:51.452Z",
+      "Bz_timestamp": "2025-06-18T16:17:51.452Z",
+      "X_timestamp": "2025-06-18T16:17:51.452Z",
+      "fireCount": 0,
+      "VEI_hist": 3,
+      "thermalVelocity": null,
+      "SO2": 0,
+      "so2Source": "IRSAT",
+      "upliftSource": "unknown"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T15:19:37.737Z",
+    "region": "Italy",
+    "riskScore": 338.8,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 124.8,
+        "contribution": 0.37
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.3
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 36,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 96,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 59.400000000000006,
+      "region": "Italy",
+      "timestamp": "2025-06-18T15:19:37.222Z",
+      "Bz_timestamp": "2025-06-18T15:19:37.222Z",
+      "X_timestamp": "2025-06-18T15:16:00Z",
+      "fireCount": 17484,
+      "VEI_hist": 3,
+      "thermalVelocity": 2869,
+      "SO2": 0.000042,
+      "so2Source": "Earth Engine",
+      "upliftSource": "unknown"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T14:59:55.948Z",
+    "region": "Italy",
+    "riskScore": 334.2,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 121.16,
+        "contribution": 0.36
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.3
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.16
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 93.2,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 58.4,
+      "region": "Italy",
+      "timestamp": "2025-06-18T14:59:55.421Z",
+      "Bz_timestamp": "2025-06-18T14:59:55.421Z",
+      "X_timestamp": "2025-06-18T14:56:00Z",
+      "fireCount": 11746,
+      "VEI_hist": 3,
+      "thermalVelocity": null,
+      "SO2": 0.000042,
+      "so2Source": "Earth Engine",
+      "upliftSource": "unknown"
+    }
+  },
+  {
+    "timestamp": "2025-06-18T13:13:21.619Z",
+    "region": "Italy",
+    "riskScore": 343,
+    "level": "yellow",
+    "topDrivers": [
+      {
+        "factor": "Cr",
+        "value": 130,
+        "contribution": 0.38
+      },
+      {
+        "factor": "T",
+        "value": 100,
+        "contribution": 0.29
+      },
+      {
+        "factor": "M",
+        "value": 52.2,
+        "contribution": 0.15
+      }
+    ],
+    "alert": {
+      "level": "yellow",
+      "min": 250,
+      "text": "Advisory – increasing tension (watch for changes)",
+      "emoji": "🟡",
+      "advice": [
+        "Stay aware of seismic trends in your region",
+        "Review emergency contacts"
+      ],
+      "calculated": true
+    },
+    "data": {
+      "S": 0,
+      "T": 100,
+      "M": 57.99999999999999,
+      "Bz": 0,
+      "X": 0,
+      "A": 1,
+      "Qf": 35,
+      "ET": 0,
+      "Gt": 25,
+      "Cr": 100,
+      "L": 1.271,
+      "V": 1.5,
+      "SwarmScore": 59.199999999999996,
+      "region": "Italy",
+      "timestamp": "2025-06-18T13:13:21.221Z",
+      "Bz_timestamp": "2025-06-18T13:13:21.221Z",
+      "X_timestamp": "2025-06-18T13:10:00Z",
+      "fireCount": 11066,
+      "VEI_hist": 3,
+      "thermalVelocity": null,
+      "SO2": 0.000042,
+      "so2Source": "Earth Engine",
+      "upliftSource": "unknown"
+    }
+  }
+]
